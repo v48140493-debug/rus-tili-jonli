@@ -1,6 +1,6 @@
 // Havolalarni faqat qo'shtirnoqlar orasiga qo'ying
 
-const SHEET_URL = "";
+const SHEET_URL = "https://script.google.com/macros/s/AKfycbyZxaby810JED2l6o5ZNg_MUz6IMVUs2A7C5PObuPbTZBadlnKU4SSPvrxbcA4uM4z-/exec";
 const TELEGRAM_URL = "";
 const title = document.getElementById("statusTitle");
 const text = document.getElementById("statusText");
