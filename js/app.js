@@ -194,6 +194,7 @@ document.getElementById("form").addEventListener("submit", (event) => {
   };
   try {
     localStorage.setItem("formData", JSON.stringify(lead));
+    window.stat?.("lid");
     window.location.href = "./thankYou.html";
   } catch {
     phoneError.textContent = "Brauzer ma’lumotni saqlashga ruxsat bermadi. Sahifani oddiy oynada oching.";
